@@ -1,0 +1,7 @@
+
+{
+  "appId": "com.mono.musicplayer",
+  "appName": "MONO",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
